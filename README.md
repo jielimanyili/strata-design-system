@@ -33,6 +33,13 @@ Tokens live in `packages/strata-ui/tokens/*.json` (light + dark) and are compile
 | Repo (public) | https://github.com/jielimanyili/strata-design-system |
 | Live demo (Vercel) | https://strata-sage-pi.vercel.app |
 
+### Versioned artifacts (jsdelivr — immutable, pinned to `v0.1.0`)
+
+```
+https://cdn.jsdelivr.net/gh/jielimanyili/strata-design-system@v0.1.0/packages/strata-ui/strata.css
+https://cdn.jsdelivr.net/gh/jielimanyili/strata-design-system@v0.1.0/packages/strata-ui/dist-catalogs/catalogs.json
+```
+
 ### Live demo (Vercel)
 
 `vercel.json` is already configured (builds the lib, then the demo, serves `apps/demo/dist`).
