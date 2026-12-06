@@ -25,6 +25,7 @@ import {
   strataDarkTheme,
   strataTheme,
 } from "@jieli/strata-ui";
+import { AgentDemo } from "./AgentDemo";
 
 const transactions = [
   { merchant: "Slack", category: "Software", status: "Cleared", card: "•• 4821", date: "Oct 21", amount: "$1,250.00" },
@@ -281,13 +282,14 @@ export default function App() {
           options={[
             { value: "components", label: "Components" },
             { value: "spend", label: "Reference · Spend" },
+            { value: "agent", label: "Agentic demo" },
           ]}
           value={view}
           onValueChange={setView}
         />
       </div>
 
-      {view === "spend" ? <SpendOverview /> : <ComponentShowcase />}
+      {view === "spend" ? <SpendOverview /> : view === "agent" ? <AgentDemo /> : <ComponentShowcase />}
     </div>
   );
 }
