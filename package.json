@@ -7,6 +7,13 @@
     "build": "pnpm --filter @jieli/strata-ui build && pnpm --filter strata-demo build",
     "dev": "pnpm --filter strata-demo dev",
     "typecheck": "pnpm -r --if-present run typecheck",
+    "test:figma-mcp": "node scripts/test-figma-mcp.mjs",
+    "contract:gate": "node scripts/contract/gate.mjs",
+    "contract:diff": "node scripts/contract/diff.mjs",
+    "contract:project": "node scripts/contract/project-figma.mjs",
+    "contract:check": "node scripts/contract/check.mjs",
+    "test:contract": "node --test scripts/contract/contract.test.mjs",
+    "lint:tokens": "node scripts/token-lint.mjs",
     "changeset": "changeset",
     "version": "changeset version",
     "release": "changeset publish"

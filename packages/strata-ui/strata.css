@@ -58,19 +58,64 @@
   --strata-motion-duration-fast: 120ms;
   --strata-motion-duration-normal: 200ms;
   --strata-motion-easing-standard: cubic-bezier(0.2, 0, 0, 1);
+  --strata-component-button-background: #2563eb;
+  --strata-component-button-foreground: #ffffff;
+  --strata-component-button-hover-background: #1d4ed8;
+  --strata-component-button-radius: 10px;
+  --strata-component-card-background: #ffffff;
+  --strata-component-card-border: #e2e8f0;
+  --strata-component-card-radius: 14px;
+  --strata-component-input-background: #ffffff;
+  --strata-component-input-border: #e2e8f0;
+  --strata-component-input-foreground: #0f172a;
+  --strata-component-input-placeholder: #64748b;
+  --strata-component-input-radius: 10px;
+  --strata-component-badge-background: #f1f5f9;
+  --strata-component-badge-foreground: #64748b;
+  --strata-component-badge-radius: 9999px;
 }
 
 .strata-dark, [data-theme="dark"] {
+  --strata-color-primary-50: #172554;
+  --strata-color-primary-100: #1e3a8a;
+  --strata-color-primary-500: #3b82f6;
+  --strata-color-primary-600: #60a5fa;
+  --strata-color-primary-700: #93c5fd;
+  --strata-color-gray-50: #0f172a;
+  --strata-color-gray-100: #1e293b;
+  --strata-color-gray-200: #334155;
+  --strata-color-gray-300: #475569;
+  --strata-color-gray-500: #64748b;
+  --strata-color-gray-700: #cbd5e1;
+  --strata-color-gray-900: #f8fafc;
   --strata-color-background: #0f172a;
   --strata-color-foreground: #f1f5f9;
   --strata-color-muted: #1e293b;
   --strata-color-muted-foreground: #94a3b8;
   --strata-color-border: #334155;
+  --strata-color-accent: #3b82f6;
+  --strata-color-accent-foreground: #ffffff;
+  --strata-color-destructive: #ef4444;
+  --strata-color-destructive-soft: #450a0a;
   --strata-color-success: #4ade80;
   --strata-color-success-soft: #14532d;
   --strata-color-warning: #fbbf24;
   --strata-color-warning-soft: #451a03;
-  --strata-color-destructive-soft: #450a0a;
+  --strata-component-button-background: #3b82f6;
+  --strata-component-button-foreground: #ffffff;
+  --strata-component-button-hover-background: #60a5fa;
+  --strata-component-button-radius: 10px;
+  --strata-component-card-background: #0f172a;
+  --strata-component-card-border: #334155;
+  --strata-component-card-radius: 14px;
+  --strata-component-input-background: #0f172a;
+  --strata-component-input-border: #334155;
+  --strata-component-input-foreground: #f1f5f9;
+  --strata-component-input-placeholder: #94a3b8;
+  --strata-component-input-radius: 10px;
+  --strata-component-badge-background: #1e293b;
+  --strata-component-badge-foreground: #94a3b8;
+  --strata-component-badge-radius: 9999px;
 }
 
 /* ------------------------------------------------------------------ */
@@ -150,7 +195,7 @@
 
 /* Input */
 .strata-input {
-  width: 100%;
+  width: auto;
   height: 40px;
   padding: 0 var(--strata-space-3);
   font-family: var(--strata-font-sans);
@@ -167,6 +212,19 @@
   outline: none;
   border-color: var(--strata-color-accent);
   box-shadow: 0 0 0 3px var(--strata-color-primary-100);
+}
+.strata-input:-webkit-autofill,
+.strata-input:-webkit-autofill:hover,
+.strata-input:-webkit-autofill:focus,
+.strata-input:autofill {
+  -webkit-text-fill-color: var(--strata-color-foreground);
+  caret-color: var(--strata-color-foreground);
+  -webkit-box-shadow: 0 0 0 1000px var(--strata-color-background) inset;
+}
+.strata-input:-webkit-autofill:focus,
+.strata-input:autofill:focus {
+  -webkit-box-shadow: 0 0 0 3px var(--strata-color-primary-100),
+    0 0 0 1000px var(--strata-color-background) inset;
 }
 
 /* ------------------------------------------------------------------ */

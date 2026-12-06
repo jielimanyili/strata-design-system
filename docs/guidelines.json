@@ -58,7 +58,8 @@
       "name": "Tokens are the only source of truth",
       "criteria": [
         { "id": "tokens.1", "check": "No literal hex/px/shadow values in component CSS", "mode": "automated", "where": "grep src/styles/components.css" },
-        { "id": "tokens.2", "check": "New values are added to tokens/*.json, not inline", "mode": "human" }
+        { "id": "tokens.2", "check": "New values are added to tokens/*.json, not inline", "mode": "human" },
+        { "id": "tokens.3", "check": "Every token follows the three-level naming — {group}.{scale}.{step} (primitive), {group}.{role} (semantic), or component.{name}.{property} (component)", "mode": "automated", "where": "scripts/token-lint.mjs" }
       ]
     }
   ]

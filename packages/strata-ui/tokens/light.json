@@ -81,5 +81,30 @@
     "easing": {
       "standard": { "value": "cubic-bezier(0.2, 0, 0, 1)" }
     }
+  },
+  "component": {
+    "button": {
+      "background": { "value": "#2563eb" },
+      "foreground": { "value": "#ffffff" },
+      "hoverBackground": { "value": "#1d4ed8" },
+      "radius": { "value": "10px" }
+    },
+    "card": {
+      "background": { "value": "#ffffff" },
+      "border": { "value": "#e2e8f0" },
+      "radius": { "value": "14px" }
+    },
+    "input": {
+      "background": { "value": "#ffffff" },
+      "border": { "value": "#e2e8f0" },
+      "foreground": { "value": "#0f172a" },
+      "placeholder": { "value": "#64748b" },
+      "radius": { "value": "10px" }
+    },
+    "badge": {
+      "background": { "value": "#f1f5f9" },
+      "foreground": { "value": "#64748b" },
+      "radius": { "value": "9999px" }
+    }
   }
 }
