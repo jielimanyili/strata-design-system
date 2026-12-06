@@ -26,6 +26,7 @@ import {
   strataTheme,
 } from "@jiel/strata-ui";
 import { AgentDemo } from "./AgentDemo";
+import { LitDemo } from "./LitDemo";
 
 const transactions = [
   { merchant: "Slack", category: "Software", status: "Cleared", card: "•• 4821", date: "Oct 21", amount: "$1,250.00" },
@@ -281,6 +282,7 @@ export default function App() {
         <SegmentedControl
           options={[
             { value: "components", label: "Components" },
+            { value: "web-components", label: "Web Components" },
             { value: "spend", label: "Reference · Spend" },
             { value: "agent", label: "Agentic demo" },
           ]}
@@ -289,7 +291,15 @@ export default function App() {
         />
       </div>
 
-      {view === "spend" ? <SpendOverview /> : view === "agent" ? <AgentDemo /> : <ComponentShowcase />}
+      {view === "spend" ? (
+        <SpendOverview />
+      ) : view === "agent" ? (
+        <AgentDemo />
+      ) : view === "web-components" ? (
+        <LitDemo />
+      ) : (
+        <ComponentShowcase />
+      )}
     </div>
   );
 }
