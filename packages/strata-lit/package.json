@@ -1,5 +1,5 @@
 {
-  "name": "@jieli/strata-lit",
+  "name": "@jiel/strata-lit",
   "version": "0.1.0",
   "description": "Strata — framework-agnostic Web Components (Lit 3) consuming the Strata design tokens.",
   "type": "module",

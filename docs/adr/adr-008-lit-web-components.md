@@ -1,4 +1,4 @@
-# ADR-008: Lit Web Components package (`@jieli/strata-lit`)
+# ADR-008: Lit Web Components package (`@jiel/strata-lit`)
 
 **Date:** 2026-11-09
 **Status:** Proposed
@@ -18,9 +18,9 @@ The token layer is already framework-agnostic: tokens are CSS custom properties 
 ## Decision: add `packages/strata-lit` — Lit 3 + TypeScript + SCSS, consuming the existing tokens
 
 ### Chosen
-- **New package** `packages/strata-lit` → `@jieli/strata-lit`, alongside `@jieli/strata-ui`. The React package is unchanged.
+- **New package** `packages/strata-lit` → `@jiel/strata-lit`, alongside `@jiel/strata-ui`. The React package is unchanged.
 - **Lit 3 + TypeScript** (decorators: `@customElement`, `@property` for public API, `@state` for internal state).
-- **Tokens are shared, not copied.** Components read `var(--strata-*)` from `@jieli/strata-ui/styles.css`, loaded once at the document level. Theming (`.strata-dark`, ADR-004) works unchanged because custom properties cross the shadow boundary.
+- **Tokens are shared, not copied.** Components read `var(--strata-*)` from `@jiel/strata-ui/styles.css`, loaded once at the document level. Theming (`.strata-dark`, ADR-004) works unchanged because custom properties cross the shadow boundary.
 - **Component styles in SCSS**, one file per component, compiled by Vite and adopted as the component's `static styles` (`import styles from './button.scss?inline'` → `unsafeCSS(styles)`). SCSS is only for authoring convenience (nesting, partials); every value is still a token.
 - **API parity with React.** Same component names, attribute names, and variant values (e.g. `<strata-button variant="primary" size="sm">` ↔ `<Button variant="primary" size="sm">`). The A2UI catalog then maps one component name to either implementation.
 - **Naming:** tag prefix `strata-` (`strata-button`, `strata-card`, `strata-tabs`).

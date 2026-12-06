@@ -8,9 +8,9 @@ A layered design system: **design tokens → React components → consumer apps*
 
 ## Build rules
 
-1. **Compose, don't recreate.** Use `@jieli/strata-ui` components (Button, Card, Input, Table, Metric, Badge, SegmentedControl, Skeleton, EmptyState, …). Don't hand-roll a component that already exists.
+1. **Compose, don't recreate.** Use `@jiel/strata-ui` components (Button, Card, Input, Table, Metric, Badge, SegmentedControl, Skeleton, EmptyState, …). Don't hand-roll a component that already exists.
 2. **Tokens only.** Style with `var(--strata-*)`. Never hardcode a hex, px, radius, shadow, or font in component CSS.
-3. **Import once.** Import `@jieli/strata-ui/styles.css` at the app root; theme by toggling `.strata-dark`.
+3. **Import once.** Import `@jiel/strata-ui/styles.css` at the app root; theme by toggling `.strata-dark`.
 4. **Numbers are tabular + right-aligned.** Amounts and quantities use `TableCell align="right"` (which applies `font-variant-numeric: var(--strata-font-numeric)`).
 5. **Every state is designed.** Include empty, loading, error, disabled, and hover/focus — not just the happy path.
 

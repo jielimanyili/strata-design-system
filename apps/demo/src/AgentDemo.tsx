@@ -1,4 +1,4 @@
-import { Badge, Button, Card, CardDescription, CardTitle } from "@jieli/strata-ui";
+import { Badge, Button, Card, CardDescription, CardTitle } from "@jiel/strata-ui";
 import type { ReactNode } from "react";
 
 /**
@@ -9,7 +9,7 @@ import type { ReactNode } from "react";
  *   4. render the valid components through the design system
  *   5. evaluate the result against a few guidelines (LLM-as-judge, mocked here)
  *
- * In production the catalog is read from @jieli/strata-ui/catalogs.json; the
+ * In production the catalog is read from @jiel/strata-ui/catalogs.json; the
  * demo hardcodes a focused subset so it is self-contained.
  */
 

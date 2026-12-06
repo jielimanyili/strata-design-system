@@ -1,7 +1,7 @@
 import { defineConfig } from 'vite';
 import { fileURLToPath } from 'node:url';
 
-// Library build for @jieli/strata-lit. Lit is externalized (peer dependency) so
+// Library build for @jiel/strata-lit. Lit is externalized (peer dependency) so
 // a consumer's single lit copy is used. SCSS is inlined per component via
 // `*.scss?inline` and adopted as `static styles` (see src/components/*.ts).
 export default defineConfig({

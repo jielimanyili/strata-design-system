@@ -32,4 +32,4 @@ Tokens + components prove the system's *engineering*; they don't yet show whethe
 - Reference experiences can drift from the library.
 
 ### Mitigations
-- The reference composes only from tokens + components (`@jieli/strata-ui` as a real dependency) — no fork.
+- The reference composes only from tokens + components (`@jiel/strata-ui` as a real dependency) — no fork.

@@ -10,7 +10,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@jieli/strata-ui": "workspace:*",
+    "@jiel/strata-ui": "workspace:*",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
   },

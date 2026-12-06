@@ -24,7 +24,7 @@ import {
   nestwellTheme,
   strataDarkTheme,
   strataTheme,
-} from "@jieli/strata-ui";
+} from "@jiel/strata-ui";
 import { AgentDemo } from "./AgentDemo";
 
 const transactions = [

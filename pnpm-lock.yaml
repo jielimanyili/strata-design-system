@@ -14,7 +14,7 @@ importers:
 
   apps/demo:
     dependencies:
-      '@jieli/strata-ui':
+      '@jiel/strata-ui':
         specifier: workspace:*
         version: link:../../packages/strata-ui
       react:

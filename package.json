@@ -1,10 +1,10 @@
 {
   "name": "strata",
   "private": true,
-  "description": "Strata — a layered design system monorepo: @jieli/strata-ui (design tokens + React components) + a demo app.",
+  "description": "Strata — a layered design system monorepo: @jiel/strata-ui (design tokens + React components) + a demo app.",
   "packageManager": "pnpm@9.15.9",
   "scripts": {
-    "build": "pnpm --filter @jieli/strata-ui build && pnpm --filter strata-demo build",
+    "build": "pnpm --filter @jiel/strata-ui build && pnpm --filter strata-demo build",
     "dev": "pnpm --filter strata-demo dev",
     "typecheck": "pnpm -r --if-present run typecheck",
     "test:figma-mcp": "node scripts/test-figma-mcp.mjs",

@@ -5,7 +5,7 @@
 
 ## Context
 
-Strata's purpose is to demonstrate end-to-end design-system engineering: **build a component library and prove it is adoptable by a real consumer**. That requires two artifacts — the library (`@jieli/strata-ui`) and a demo app that imports it — which must version and iterate together.
+Strata's purpose is to demonstrate end-to-end design-system engineering: **build a component library and prove it is adoptable by a real consumer**. That requires two artifacts — the library (`@jiel/strata-ui`) and a demo app that imports it — which must version and iterate together.
 
 ## Decision: Two projects in one pnpm workspace
 

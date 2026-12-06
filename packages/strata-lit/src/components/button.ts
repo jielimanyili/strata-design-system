@@ -6,7 +6,7 @@ export type ButtonSize = 'sm' | 'md' | 'lg';
 
 /**
  * `<strata-button>` — a token-driven button. API mirrors `<Button>` in
- * `@jieli/strata-ui`.
+ * `@jiel/strata-ui`.
  *
  * @attr variant  primary | secondary | ghost (default primary)
  * @attr size     sm | md | lg (default md)

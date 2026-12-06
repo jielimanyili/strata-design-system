@@ -4,8 +4,8 @@ A layered design system, built to demonstrate end-to-end design-system engineeri
 
 ## Structure
 
-- `packages/strata-ui` — `@jieli/strata-ui`, the design system (design tokens as CSS variables + React components).
-- `apps/demo` — a Vite + React app that consumes `@jieli/strata`.
+- `packages/strata-ui` — `@jiel/strata-ui`, the design system (design tokens as CSS variables + React components).
+- `apps/demo` — a Vite + React app that consumes `@jiel/strata`.
 - `AGENTS.md` — guidance for AI agents (build rules + check-your-work).
 - `docs/design-principles.md` + `docs/guidelines.json` — evaluation criteria (human + machine-readable).
 
@@ -18,8 +18,8 @@ pnpm dev         # run the demo app (build the library first)
 pnpm typecheck   # typecheck all packages
 
 # Storybook (component docs + a11y)
-pnpm --filter @jieli/strata-ui storybook        # run the docs UI (dev)
-pnpm --filter @jieli/strata-ui build-storybook  # build static docs
+pnpm --filter @jiel/strata-ui storybook        # run the docs UI (dev)
+pnpm --filter @jiel/strata-ui build-storybook  # build static docs
 ```
 
 ## Design tokens
@@ -67,7 +67,7 @@ npx vercel --prod     # production URL
 ### Storybook (Chromatic)
 
 ```bash
-pnpm --filter @jieli/strata-ui chromatic
+pnpm --filter @jiel/strata-ui chromatic
 ```
 
 > Needs `CHROMATIC_PROJECT_TOKEN` (see `.env.example`). Publishes hosted component docs with visual regression + a11y.

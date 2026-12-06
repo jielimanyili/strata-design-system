@@ -21,7 +21,7 @@ jobs:
 
       - run: pnpm install --no-frozen-lockfile
 
-      - run: pnpm --filter @jieli/strata-ui build
+      - run: pnpm --filter @jiel/strata-ui build
 
       # Validates the package is publishable without actually publishing.
       # To release for real: add an NPM_TOKEN secret and switch to `pnpm release`

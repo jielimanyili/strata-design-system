@@ -3,7 +3,7 @@ import styles from './card.scss?inline';
 
 /**
  * `<strata-card>` — a token-driven surface container. API mirrors `<Card>` /
- * `<CardTitle>` / `<CardDescription>` in `@jieli/strata-ui`, collapsed into one
+ * `<CardTitle>` / `<CardDescription>` in `@jiel/strata-ui`, collapsed into one
  * element with named slots.
  *
  * Slots:

@@ -1,16 +1,16 @@
-# @jieli/strata-lit
+# @jiel/strata-lit
 
 Framework-agnostic **Web Components** (Lit 3 + TypeScript) for the Strata design
 system. Consumes the shared Strata design tokens (`--strata-*` CSS custom
-properties) — load `@jieli/strata-ui/styles.css` once at the document level;
+properties) — load `@jiel/strata-ui/styles.css` once at the document level;
 custom properties inherit through the shadow boundary, so theming
 (`.strata-dark`) works unchanged.
 
 ## Usage
 
 ```html
-<link rel="stylesheet" href="@jieli/strata-ui/styles.css" />
-<script type="module" src="@jieli/strata-lit/dist/strata-lit.js"></script>
+<link rel="stylesheet" href="@jiel/strata-ui/styles.css" />
+<script type="module" src="@jiel/strata-lit/dist/strata-lit.js"></script>
 
 <strata-button variant="primary" size="md">Save</strata-button>
 
@@ -38,8 +38,8 @@ custom properties inherit through the shadow boundary, so theming
 ## Build
 
 ```bash
-pnpm --filter @jieli/strata-lit build   # vite build + declaration emit
-pnpm --filter @jieli/strata-lit typecheck
+pnpm --filter @jiel/strata-lit build   # vite build + declaration emit
+pnpm --filter @jiel/strata-lit typecheck
 ```
 
-See ADR-008 for the design rationale and parity contract with `@jieli/strata-ui`.
+See ADR-008 for the design rationale and parity contract with `@jiel/strata-ui`.

@@ -7,11 +7,11 @@ Strata is a **layered design system**: design tokens at the base, primitive comp
 ```
 ┌──────────────────────────────────────────────────┐
 │  apps/demo — consumer (Vite + React 19)          │
-│  imports @jieli/strata-ui + styles.css           │
+│  imports @jiel/strata-ui + styles.css           │
 └───────────────────────┬──────────────────────────┘
                         │ workspace:* dependency
 ┌───────────────────────▼──────────────────────────┐
-│  packages/strata-ui — @jieli/strata-ui           │
+│  packages/strata-ui — @jiel/strata-ui           │
 │  ┌─────────────────────────────────────────────┐ │
 │  │ components (Button, Card, Input, …)         │ │  consume tokens via CSS
 │  │  • React + TypeScript + forwardRef          │ │  variables (var(--strata-*))
@@ -29,7 +29,7 @@ Strata is a **layered design system**: design tokens at the base, primitive comp
 
 | Package | Name | Responsibility |
 |---|---|---|
-| `packages/strata-ui` | `@jieli/strata-ui` | Tokens + components; public API via `src/index.ts`; ships `strata.css` |
+| `packages/strata-ui` | `@jiel/strata-ui` | Tokens + components; public API via `src/index.ts`; ships `strata.css` |
 | `apps/demo` | `strata-demo` | Consumes the DS to prove **adoption** — the demo is the "integration" evidence |
 
 ## Token flow
@@ -37,7 +37,7 @@ Strata is a **layered design system**: design tokens at the base, primitive comp
 1. `tokens/*.json` is the source of truth (light + dark).
 2. `scripts/build-tokens.mjs` (Style Dictionary) generates `strata.css` (`:root` + `.strata-dark`) and `src/generated/tokens.ts`.
 3. Component CSS references `var(--strata-*)` — never literal values.
-4. Consumers import `@jieli/strata-ui/styles.css` once at the root; flipping `.strata-dark` re-skins everything.
+4. Consumers import `@jiel/strata-ui/styles.css` once at the root; flipping `.strata-dark` re-skins everything.
 
 ## Theming
 
@@ -48,7 +48,7 @@ Strata is a **layered design system**: design tokens at the base, primitive comp
 ## Build & distribution
 
 - `tsup` compiles `src/index.ts` → ESM (`dist/index.js`) + CJS (`dist/index.cjs`) + types (`.d.ts`).
-- `strata.css` ships as a standalone file (`@jieli/strata-ui/styles.css`) — no runtime CSS-in-JS.
+- `strata.css` ships as a standalone file (`@jiel/strata-ui/styles.css`) — no runtime CSS-in-JS.
 - `react`/`react-dom` are peer dependencies (externalized in the build).
 
 ## Roadmap
@@ -58,4 +58,4 @@ Strata is a **layered design system**: design tokens at the base, primitive comp
 - [ ] Figma → tokens pipeline (design↔dev handoff automation) — native Figma Variables (see ADR-009, proposed)
 - [ ] Base UI primitives for Dialog/Tabs/Tooltip (accessibility)
 - [ ] Vitest + Testing Library + jest-axe
-- [ ] `@jieli/strata-lit` — Lit Web Components sharing the same tokens (see ADR-008, proposed)
+- [ ] `@jiel/strata-lit` — Lit Web Components sharing the same tokens (see ADR-008, proposed)

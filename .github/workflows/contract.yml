@@ -30,4 +30,4 @@ jobs:
         run: pnpm test:contract
 
       - name: Build packages
-        run: pnpm --filter @jieli/strata-ui build
+        run: pnpm --filter @jiel/strata-ui build
