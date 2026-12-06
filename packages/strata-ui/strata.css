@@ -131,7 +131,7 @@
   gap: var(--strata-space-2);
   font-family: var(--strata-font-sans);
   font-weight: var(--strata-font-weight-medium);
-  border-radius: var(--strata-radius-md);
+  border-radius: var(--strata-component-button-radius);
   border: 1px solid transparent;
   cursor: pointer;
   transition: background-color 120ms ease, border-color 120ms ease, color 120ms ease;
@@ -146,11 +146,11 @@
 }
 
 .strata-button--primary {
-  background: var(--strata-color-accent);
-  color: var(--strata-color-accent-foreground);
+  background: var(--strata-component-button-background);
+  color: var(--strata-component-button-foreground);
 }
 .strata-button--primary:hover:not(:disabled) {
-  background: var(--strata-color-primary-600);
+  background: var(--strata-component-button-hover-background);
 }
 
 .strata-button--secondary {
@@ -176,10 +176,10 @@
 
 /* Card */
 .strata-card {
-  background: var(--strata-color-background);
+  background: var(--strata-component-card-background);
   color: var(--strata-color-foreground);
-  border: 1px solid var(--strata-color-border);
-  border-radius: var(--strata-radius-lg);
+  border: 1px solid var(--strata-component-card-border);
+  border-radius: var(--strata-component-card-radius);
   box-shadow: var(--strata-shadow-sm);
   padding: var(--strata-space-5);
 }
@@ -200,13 +200,13 @@
   padding: 0 var(--strata-space-3);
   font-family: var(--strata-font-sans);
   font-size: var(--strata-font-size-base);
-  color: var(--strata-color-foreground);
-  background: var(--strata-color-background);
-  border: 1px solid var(--strata-color-border);
-  border-radius: var(--strata-radius-md);
+  color: var(--strata-component-input-foreground);
+  background: var(--strata-component-input-background);
+  border: 1px solid var(--strata-component-input-border);
+  border-radius: var(--strata-component-input-radius);
 }
 .strata-input::placeholder {
-  color: var(--strata-color-muted-foreground);
+  color: var(--strata-component-input-placeholder);
 }
 .strata-input:focus {
   outline: none;
@@ -343,10 +343,10 @@
   font-family: var(--strata-font-sans);
   font-size: var(--strata-font-size-sm);
   font-weight: var(--strata-font-weight-medium);
-  border-radius: var(--strata-radius-full);
+  border-radius: var(--strata-component-badge-radius);
   border: 1px solid transparent;
 }
-.strata-badge--default { background: var(--strata-color-muted); color: var(--strata-color-foreground); }
+.strata-badge--default { background: var(--strata-component-badge-background); color: var(--strata-component-badge-foreground); }
 .strata-badge--primary { background: var(--strata-color-accent); color: var(--strata-color-accent-foreground); }
 .strata-badge--outline { background: transparent; color: var(--strata-color-foreground); border-color: var(--strata-color-border); }
 .strata-badge--destructive { background: var(--strata-color-destructive); color: #ffffff; }
