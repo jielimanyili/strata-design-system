@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useLayoutEffect, useState } from "react";
 import {
   Badge,
   Button,
@@ -20,6 +20,10 @@ import {
   TableRow,
   Tabs,
   Tooltip,
+  nestwellDarkTheme,
+  nestwellTheme,
+  strataDarkTheme,
+  strataTheme,
 } from "@jieli/strata-ui";
 
 const transactions = [
@@ -225,18 +229,51 @@ function SpendOverview() {
 
 export default function App() {
   const [dark, setDark] = useState(false);
+  const [brand, setBrand] = useState<"strata" | "nestwell">("strata");
   const [view, setView] = useState("components");
 
+  // Apply the legacy token theme on <html> rather than the app root, so that
+  // portaled popups (Tooltip/Select/Dialog render into document.body) inherit
+  // the dark palette too. useLayoutEffect avoids a flash on toggle.
+  useLayoutEffect(() => {
+    if (dark) {
+      document.documentElement.setAttribute("data-theme", "dark");
+    } else {
+      document.documentElement.removeAttribute("data-theme");
+    }
+  }, [dark]);
+
+  const themeClass = dark
+    ? brand === "nestwell"
+      ? nestwellDarkTheme
+      : strataDarkTheme
+    : brand === "nestwell"
+      ? nestwellTheme
+      : strataTheme;
+
   return (
-    <div className={dark ? "strata-dark demo-shell" : "demo-shell"}>
+    <div
+      className={[themeClass, "demo-shell"].filter(Boolean).join(" ")}
+    >
       <header className="demo-header">
         <div>
           <h1>Strata</h1>
           <p>A layered design system — tokens → components → adoption.</p>
         </div>
-        <Button variant="ghost" size="sm" onClick={() => setDark((d) => !d)}>
-          Toggle {dark ? "light" : "dark"}
-        </Button>
+        <div className="demo-header-actions">
+          <Button
+            variant="ghost"
+            size="sm"
+            onClick={() =>
+              setBrand((b) => (b === "strata" ? "nestwell" : "strata"))
+            }
+          >
+            Brand: {brand === "strata" ? "Strata" : "Nestwell"}
+          </Button>
+          <Button variant="ghost" size="sm" onClick={() => setDark((d) => !d)}>
+            Toggle {dark ? "light" : "dark"}
+          </Button>
+        </div>
       </header>
 
       <div className="demo-view">

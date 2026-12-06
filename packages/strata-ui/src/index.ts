@@ -25,4 +25,12 @@ export {
   type SegmentedControlOption,
 } from "./components/SegmentedControl";
 export * as tokens from "./generated/tokens";
+export {
+  themeContract,
+  strataTheme,
+  strataDarkTheme,
+  nestwellTheme,
+  nestwellDarkTheme,
+} from "./theme";
+
 

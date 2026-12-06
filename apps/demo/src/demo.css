@@ -24,6 +24,11 @@
   color: var(--strata-color-muted-foreground);
 }
 
+.demo-header-actions {
+  display: flex;
+  gap: var(--strata-space-2);
+}
+
 .demo-main {
   max-width: 640px;
   display: flex;

@@ -1,0 +1,33 @@
+name: Contract check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  contract-check:
+    name: Contract gate + drift check + PoC tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+
+      - run: pnpm install --no-frozen-lockfile
+
+      # Drift check runs FIRST (before any build) so the on-disk catalogs.json is
+      # still the committed version being validated against a fresh regeneration.
+      - name: Contract drift check (regenerate → must match committed)
+        run: pnpm contract:check
+
+      - name: Contract PoC tests (gate + diff + semver, both loops)
+        run: pnpm test:contract
+
+      - name: Build packages
+        run: pnpm --filter @jieli/strata-ui build

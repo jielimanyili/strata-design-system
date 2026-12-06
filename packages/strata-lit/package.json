@@ -1,0 +1,31 @@
+{
+  "name": "@jieli/strata-lit",
+  "version": "0.1.0",
+  "description": "Strata — framework-agnostic Web Components (Lit 3) consuming the Strata design tokens.",
+  "type": "module",
+  "module": "./dist/strata-lit.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/strata-lit.js"
+    }
+  },
+  "files": ["dist"],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "vite build && tsc",
+    "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "lit": "^3.0.0"
+  },
+  "devDependencies": {
+    "lit": "^3.2.1",
+    "sass": "^1.80.0",
+    "typescript": "^5.7.0",
+    "vite": "^6.0.0"
+  }
+}

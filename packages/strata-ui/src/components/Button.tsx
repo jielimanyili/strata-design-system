@@ -1,33 +1,27 @@
-import { cva, cx, type VariantProps } from "class-variance-authority";
 import { forwardRef } from "react";
-
-const button = cva("strata-button", {
-  variants: {
-    variant: {
-      primary: "strata-button--primary",
-      secondary: "strata-button--secondary",
-      ghost: "strata-button--ghost",
-    },
-    size: {
-      sm: "strata-button--sm",
-      md: "strata-button--md",
-      lg: "strata-button--lg",
-    },
-  },
-  defaultVariants: {
-    variant: "primary",
-    size: "md",
-  },
-});
+import { buttonRecipe } from "./Button.css";
 
 export interface ButtonProps
-  extends React.ButtonHTMLAttributes<HTMLButtonElement>,
-    VariantProps<typeof button> {}
+  extends React.ButtonHTMLAttributes<HTMLButtonElement> {
+  /** Visual style. Keys must match Button.css.ts `variants.variant`. */
+  variant?: "primary" | "secondary" | "ghost";
+  /** Size. Keys must match Button.css.ts `variants.size`. */
+  size?: "sm" | "md" | "lg";
+}
 
 export const Button = forwardRef<HTMLButtonElement, ButtonProps>(
   ({ className, variant, size, type = "button", ...props }, ref) => (
-    <button ref={ref} type={type} className={cx(button({ variant, size }), className)} {...props} />
+    <button
+      ref={ref}
+      type={type}
+      className={[buttonRecipe({ variant, size }), className]
+        .filter(Boolean)
+        .join(" ")}
+      {...props}
+    />
   ),
 );
 
 Button.displayName = "Button";
+
+

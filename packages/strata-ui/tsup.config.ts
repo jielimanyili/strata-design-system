@@ -1,4 +1,5 @@
 import { defineConfig } from "tsup";
+import { vanillaExtractPlugin } from "@vanilla-extract/esbuild-plugin";
 
 export default defineConfig({
   entry: ["src/index.ts"],
@@ -7,4 +8,5 @@ export default defineConfig({
   sourcemap: true,
   clean: true,
   external: ["react", "react-dom", /^@base-ui\/react/],
+  esbuildPlugins: [vanillaExtractPlugin()],
 });

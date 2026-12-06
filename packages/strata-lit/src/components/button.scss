@@ -1,0 +1,74 @@
+:host {
+  display: inline-flex;
+}
+
+.strata-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--strata-space-2);
+  font-family: var(--strata-font-sans);
+  font-weight: var(--strata-font-weight-medium);
+  border-radius: var(--strata-radius-md);
+  border: 1px solid transparent;
+  background: none;
+  color: inherit;
+  cursor: pointer;
+  transition: background-color 120ms ease, border-color 120ms ease, color 120ms ease;
+
+  &:focus-visible {
+    outline: 2px solid var(--strata-color-accent);
+    outline-offset: 2px;
+  }
+
+  &:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+}
+
+.strata-button--primary {
+  background: var(--strata-color-accent);
+  color: var(--strata-color-accent-foreground);
+
+  &:hover:not(:disabled) {
+    background: var(--strata-color-primary-600);
+  }
+}
+
+.strata-button--secondary {
+  background: var(--strata-color-muted);
+  color: var(--strata-color-foreground);
+  border-color: var(--strata-color-border);
+
+  &:hover:not(:disabled) {
+    background: var(--strata-color-gray-200);
+  }
+}
+
+.strata-button--ghost {
+  background: transparent;
+  color: var(--strata-color-foreground);
+
+  &:hover:not(:disabled) {
+    background: var(--strata-color-muted);
+  }
+}
+
+.strata-button--sm {
+  height: 32px;
+  padding: 0 var(--strata-space-3);
+  font-size: var(--strata-font-size-sm);
+}
+
+.strata-button--md {
+  height: 40px;
+  padding: 0 var(--strata-space-4);
+  font-size: var(--strata-font-size-base);
+}
+
+.strata-button--lg {
+  height: 48px;
+  padding: 0 var(--strata-space-6);
+  font-size: var(--strata-font-size-lg);
+}

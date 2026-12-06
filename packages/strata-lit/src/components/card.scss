@@ -1,0 +1,23 @@
+:host {
+  display: block;
+}
+
+.strata-card {
+  background: var(--strata-color-background);
+  color: var(--strata-color-foreground);
+  border: 1px solid var(--strata-color-border);
+  border-radius: var(--strata-radius-lg);
+  box-shadow: var(--strata-shadow-sm);
+  padding: var(--strata-space-5);
+}
+
+::slotted([slot='title']) {
+  font-size: var(--strata-font-size-lg);
+  font-weight: var(--strata-font-weight-semibold);
+  margin: 0 0 var(--strata-space-2);
+}
+
+::slotted([slot='description']) {
+  color: var(--strata-color-muted-foreground);
+  margin: 0;
+}

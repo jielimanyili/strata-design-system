@@ -1,0 +1,883 @@
+{
+  "schemaVersion": 1,
+  "library": "Strata",
+  "variables": [
+    {
+      "name": "color.primary.50",
+      "type": "COLOR",
+      "valuesByMode": {
+        "Light": "#eef4ff",
+        "Dark": "#172554"
+      }
+    },
+    {
+      "name": "color.primary.100",
+      "type": "COLOR",
+      "valuesByMode": {
+        "Light": "#d9e6ff",
+        "Dark": "#1e3a8a"
+      }
+    },
+    {
+      "name": "color.primary.500",
+      "type": "COLOR",
+      "valuesByMode": {
+        "Light": "#2563eb",
+        "Dark": "#3b82f6"
+      }
+    },
+    {
+      "name": "color.primary.600",
+      "type": "COLOR",
+      "valuesByMode": {
+        "Light": "#1d4ed8",
+        "Dark": "#60a5fa"
+      }
+    },
+    {
+      "name": "color.primary.700",
+      "type": "COLOR",
+      "valuesByMode": {
+        "Light": "#1e40af",
+        "Dark": "#93c5fd"
+      }
+    },
+    {
+      "name": "color.gray.50",
+      "type": "COLOR",
+      "valuesByMode": {
+        "Light": "#f8fafc",
+        "Dark": "#0f172a"
+      }
+    },
+    {
+      "name": "color.gray.100",
+      "type": "COLOR",
+      "valuesByMode": {
+        "Light": "#f1f5f9",
+        "Dark": "#1e293b"
+      }
+    },
+    {
+      "name": "color.gray.200",
+      "type": "COLOR",
+      "valuesByMode": {
+        "Light": "#e2e8f0",
+        "Dark": "#334155"
+      }
+    },
+    {
+      "name": "color.gray.300",
+      "type": "COLOR",
+      "valuesByMode": {
+        "Light": "#cbd5e1",
+        "Dark": "#475569"
+      }
+    },
+    {
+      "name": "color.gray.500",
+      "type": "COLOR",
+      "valuesByMode": {
+        "Light": "#64748b",
+        "Dark": "#64748b"
+      }
+    },
+    {
+      "name": "color.gray.700",
+      "type": "COLOR",
+      "valuesByMode": {
+        "Light": "#334155",
+        "Dark": "#cbd5e1"
+      }
+    },
+    {
+      "name": "color.gray.900",
+      "type": "COLOR",
+      "valuesByMode": {
+        "Light": "#0f172a",
+        "Dark": "#f8fafc"
+      }
+    },
+    {
+      "name": "color.background",
+      "type": "COLOR",
+      "valuesByMode": {
+        "Light": "#ffffff",
+        "Dark": "#0f172a"
+      }
+    },
+    {
+      "name": "color.foreground",
+      "type": "COLOR",
+      "valuesByMode": {
+        "Light": "#0f172a",
+        "Dark": "#f1f5f9"
+      }
+    },
+    {
+      "name": "color.muted",
+      "type": "COLOR",
+      "valuesByMode": {
+        "Light": "#f1f5f9",
+        "Dark": "#1e293b"
+      }
+    },
+    {
+      "name": "color.mutedForeground",
+      "type": "COLOR",
+      "valuesByMode": {
+        "Light": "#64748b",
+        "Dark": "#94a3b8"
+      }
+    },
+    {
+      "name": "color.border",
+      "type": "COLOR",
+      "valuesByMode": {
+        "Light": "#e2e8f0",
+        "Dark": "#334155"
+      }
+    },
+    {
+      "name": "color.accent",
+      "type": "COLOR",
+      "valuesByMode": {
+        "Light": "#2563eb",
+        "Dark": "#3b82f6"
+      }
+    },
+    {
+      "name": "color.accentForeground",
+      "type": "COLOR",
+      "valuesByMode": {
+        "Light": "#ffffff",
+        "Dark": "#ffffff"
+      }
+    },
+    {
+      "name": "color.destructive",
+      "type": "COLOR",
+      "valuesByMode": {
+        "Light": "#dc2626",
+        "Dark": "#ef4444"
+      }
+    },
+    {
+      "name": "color.destructiveSoft",
+      "type": "COLOR",
+      "valuesByMode": {
+        "Light": "#fee2e2",
+        "Dark": "#450a0a"
+      }
+    },
+    {
+      "name": "color.success",
+      "type": "COLOR",
+      "valuesByMode": {
+        "Light": "#16a34a",
+        "Dark": "#4ade80"
+      }
+    },
+    {
+      "name": "color.successSoft",
+      "type": "COLOR",
+      "valuesByMode": {
+        "Light": "#dcfce7",
+        "Dark": "#14532d"
+      }
+    },
+    {
+      "name": "color.warning",
+      "type": "COLOR",
+      "valuesByMode": {
+        "Light": "#d97706",
+        "Dark": "#fbbf24"
+      }
+    },
+    {
+      "name": "color.warningSoft",
+      "type": "COLOR",
+      "valuesByMode": {
+        "Light": "#fef3c7",
+        "Dark": "#451a03"
+      }
+    },
+    {
+      "name": "space.1",
+      "type": "FLOAT",
+      "valuesByMode": {
+        "Light": "4px",
+        "Dark": "4px"
+      }
+    },
+    {
+      "name": "space.2",
+      "type": "FLOAT",
+      "valuesByMode": {
+        "Light": "8px",
+        "Dark": "8px"
+      }
+    },
+    {
+      "name": "space.3",
+      "type": "FLOAT",
+      "valuesByMode": {
+        "Light": "12px",
+        "Dark": "12px"
+      }
+    },
+    {
+      "name": "space.4",
+      "type": "FLOAT",
+      "valuesByMode": {
+        "Light": "16px",
+        "Dark": "16px"
+      }
+    },
+    {
+      "name": "space.5",
+      "type": "FLOAT",
+      "valuesByMode": {
+        "Light": "20px",
+        "Dark": "20px"
+      }
+    },
+    {
+      "name": "space.6",
+      "type": "FLOAT",
+      "valuesByMode": {
+        "Light": "24px",
+        "Dark": "24px"
+      }
+    },
+    {
+      "name": "space.8",
+      "type": "FLOAT",
+      "valuesByMode": {
+        "Light": "32px",
+        "Dark": "32px"
+      }
+    },
+    {
+      "name": "radius.sm",
+      "type": "FLOAT",
+      "valuesByMode": {
+        "Light": "6px",
+        "Dark": "6px"
+      }
+    },
+    {
+      "name": "radius.md",
+      "type": "FLOAT",
+      "valuesByMode": {
+        "Light": "10px",
+        "Dark": "10px"
+      }
+    },
+    {
+      "name": "radius.lg",
+      "type": "FLOAT",
+      "valuesByMode": {
+        "Light": "14px",
+        "Dark": "14px"
+      }
+    },
+    {
+      "name": "radius.full",
+      "type": "FLOAT",
+      "valuesByMode": {
+        "Light": "9999px",
+        "Dark": "9999px"
+      }
+    },
+    {
+      "name": "font.sans",
+      "type": "STRING",
+      "valuesByMode": {
+        "Light": "ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+        "Dark": "ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif"
+      }
+    },
+    {
+      "name": "font.mono",
+      "type": "STRING",
+      "valuesByMode": {
+        "Light": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+        "Dark": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+      }
+    },
+    {
+      "name": "font.numeric",
+      "type": "STRING",
+      "valuesByMode": {
+        "Light": "tabular-nums",
+        "Dark": "tabular-nums"
+      }
+    },
+    {
+      "name": "font.size.xs",
+      "type": "FLOAT",
+      "valuesByMode": {
+        "Light": "0.75rem",
+        "Dark": "0.75rem"
+      }
+    },
+    {
+      "name": "font.size.sm",
+      "type": "FLOAT",
+      "valuesByMode": {
+        "Light": "0.875rem",
+        "Dark": "0.875rem"
+      }
+    },
+    {
+      "name": "font.size.base",
+      "type": "FLOAT",
+      "valuesByMode": {
+        "Light": "1rem",
+        "Dark": "1rem"
+      }
+    },
+    {
+      "name": "font.size.lg",
+      "type": "FLOAT",
+      "valuesByMode": {
+        "Light": "1.125rem",
+        "Dark": "1.125rem"
+      }
+    },
+    {
+      "name": "font.size.xl",
+      "type": "FLOAT",
+      "valuesByMode": {
+        "Light": "1.5rem",
+        "Dark": "1.5rem"
+      }
+    },
+    {
+      "name": "font.size.2xl",
+      "type": "FLOAT",
+      "valuesByMode": {
+        "Light": "1.875rem",
+        "Dark": "1.875rem"
+      }
+    },
+    {
+      "name": "font.size.3xl",
+      "type": "FLOAT",
+      "valuesByMode": {
+        "Light": "2.25rem",
+        "Dark": "2.25rem"
+      }
+    },
+    {
+      "name": "font.lineHeight.tight",
+      "type": "FLOAT",
+      "valuesByMode": {
+        "Light": "1.25",
+        "Dark": "1.25"
+      }
+    },
+    {
+      "name": "font.lineHeight.normal",
+      "type": "FLOAT",
+      "valuesByMode": {
+        "Light": "1.5",
+        "Dark": "1.5"
+      }
+    },
+    {
+      "name": "font.weight.normal",
+      "type": "FLOAT",
+      "valuesByMode": {
+        "Light": "400",
+        "Dark": "400"
+      }
+    },
+    {
+      "name": "font.weight.medium",
+      "type": "FLOAT",
+      "valuesByMode": {
+        "Light": "500",
+        "Dark": "500"
+      }
+    },
+    {
+      "name": "font.weight.semibold",
+      "type": "FLOAT",
+      "valuesByMode": {
+        "Light": "600",
+        "Dark": "600"
+      }
+    },
+    {
+      "name": "font.weight.bold",
+      "type": "FLOAT",
+      "valuesByMode": {
+        "Light": "700",
+        "Dark": "700"
+      }
+    },
+    {
+      "name": "shadow.sm",
+      "type": "STRING",
+      "valuesByMode": {
+        "Light": "0 1px 2px rgb(0 0 0 / 0.05)",
+        "Dark": "0 1px 2px rgb(0 0 0 / 0.05)"
+      }
+    },
+    {
+      "name": "shadow.md",
+      "type": "STRING",
+      "valuesByMode": {
+        "Light": "0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1)",
+        "Dark": "0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1)"
+      }
+    },
+    {
+      "name": "motion.duration.fast",
+      "type": "FLOAT",
+      "valuesByMode": {
+        "Light": "120ms",
+        "Dark": "120ms"
+      }
+    },
+    {
+      "name": "motion.duration.normal",
+      "type": "FLOAT",
+      "valuesByMode": {
+        "Light": "200ms",
+        "Dark": "200ms"
+      }
+    },
+    {
+      "name": "motion.easing.standard",
+      "type": "STRING",
+      "valuesByMode": {
+        "Light": "cubic-bezier(0.2, 0, 0, 1)",
+        "Dark": "cubic-bezier(0.2, 0, 0, 1)"
+      }
+    }
+  ],
+  "components": [
+    {
+      "name": "Badge",
+      "properties": [
+        {
+          "name": "variant",
+          "type": "VARIANT",
+          "options": [
+            "default",
+            "primary",
+            "outline",
+            "destructive",
+            "success",
+            "warning"
+          ],
+          "default": "default"
+        }
+      ],
+      "bindings": [
+        {
+          "slot": "background",
+          "variable": "color.accent"
+        },
+        {
+          "slot": "foreground",
+          "variable": "color.accentForeground"
+        },
+        {
+          "slot": "radius",
+          "variable": "radius.full"
+        },
+        {
+          "slot": "fontSize",
+          "variable": "font.size.xs"
+        },
+        {
+          "slot": "fontWeight",
+          "variable": "font.weight.semibold"
+        }
+      ],
+      "layout": {
+        "paddingX": "space.2",
+        "paddingY": "space.1"
+      }
+    },
+    {
+      "name": "Button",
+      "properties": [
+        {
+          "name": "variant",
+          "type": "VARIANT",
+          "options": [
+            "primary",
+            "secondary",
+            "ghost"
+          ],
+          "default": "primary"
+        },
+        {
+          "name": "size",
+          "type": "VARIANT",
+          "options": [
+            "sm",
+            "md",
+            "lg"
+          ],
+          "default": "md"
+        }
+      ],
+      "bindings": [
+        {
+          "slot": "background",
+          "variable": "color.accent"
+        },
+        {
+          "slot": "foreground",
+          "variable": "color.accentForeground"
+        },
+        {
+          "slot": "radius",
+          "variable": "radius.md"
+        },
+        {
+          "slot": "fontFamily",
+          "variable": "font.sans"
+        },
+        {
+          "slot": "fontSize",
+          "variable": "font.size.sm"
+        },
+        {
+          "slot": "fontWeight",
+          "variable": "font.weight.medium"
+        }
+      ],
+      "layout": {
+        "height": "space.8",
+        "paddingX": "space.4",
+        "gap": "space.2"
+      }
+    },
+    {
+      "name": "Card",
+      "properties": [],
+      "bindings": [
+        {
+          "slot": "background",
+          "variable": "color.background"
+        },
+        {
+          "slot": "border",
+          "variable": "color.border"
+        },
+        {
+          "slot": "radius",
+          "variable": "radius.lg"
+        },
+        {
+          "slot": "shadow",
+          "variable": "shadow.sm"
+        }
+      ],
+      "layout": {
+        "padding": "space.6",
+        "gap": "space.4"
+      }
+    },
+    {
+      "name": "CardDescription",
+      "properties": [],
+      "bindings": [],
+      "layout": {}
+    },
+    {
+      "name": "CardTitle",
+      "properties": [],
+      "bindings": [],
+      "layout": {}
+    },
+    {
+      "name": "Dialog",
+      "properties": [],
+      "bindings": [
+        {
+          "slot": "background",
+          "variable": "color.background"
+        },
+        {
+          "slot": "border",
+          "variable": "color.border"
+        },
+        {
+          "slot": "radius",
+          "variable": "radius.lg"
+        },
+        {
+          "slot": "shadow",
+          "variable": "shadow.md"
+        }
+      ],
+      "layout": {
+        "padding": "space.6"
+      }
+    },
+    {
+      "name": "EmptyState",
+      "properties": [],
+      "bindings": [
+        {
+          "slot": "foreground",
+          "variable": "color.mutedForeground"
+        },
+        {
+          "slot": "background",
+          "variable": "color.muted"
+        }
+      ],
+      "layout": {
+        "padding": "space.8",
+        "gap": "space.4"
+      }
+    },
+    {
+      "name": "Input",
+      "properties": [],
+      "bindings": [
+        {
+          "slot": "background",
+          "variable": "color.background"
+        },
+        {
+          "slot": "border",
+          "variable": "color.border"
+        },
+        {
+          "slot": "foreground",
+          "variable": "color.foreground"
+        },
+        {
+          "slot": "radius",
+          "variable": "radius.md"
+        },
+        {
+          "slot": "fontSize",
+          "variable": "font.size.sm"
+        }
+      ],
+      "layout": {
+        "height": "space.8",
+        "paddingX": "space.3"
+      }
+    },
+    {
+      "name": "Metric",
+      "properties": [
+        {
+          "name": "tone",
+          "type": "VARIANT",
+          "options": [
+            "positive",
+            "negative",
+            "neutral"
+          ]
+        }
+      ],
+      "bindings": [
+        {
+          "slot": "foreground",
+          "variable": "color.foreground"
+        },
+        {
+          "slot": "fontSize",
+          "variable": "font.size.3xl"
+        },
+        {
+          "slot": "fontWeight",
+          "variable": "font.weight.bold"
+        },
+        {
+          "slot": "numeric",
+          "variable": "font.numeric"
+        }
+      ],
+      "layout": {
+        "gap": "space.1"
+      }
+    },
+    {
+      "name": "SegmentedControl",
+      "properties": [],
+      "bindings": [
+        {
+          "slot": "background",
+          "variable": "color.muted"
+        },
+        {
+          "slot": "foreground",
+          "variable": "color.foreground"
+        },
+        {
+          "slot": "radius",
+          "variable": "radius.md"
+        }
+      ],
+      "layout": {
+        "padding": "space.1",
+        "gap": "space.1"
+      }
+    },
+    {
+      "name": "Select",
+      "properties": [],
+      "bindings": [
+        {
+          "slot": "background",
+          "variable": "color.background"
+        },
+        {
+          "slot": "border",
+          "variable": "color.border"
+        },
+        {
+          "slot": "foreground",
+          "variable": "color.foreground"
+        },
+        {
+          "slot": "radius",
+          "variable": "radius.md"
+        },
+        {
+          "slot": "fontSize",
+          "variable": "font.size.sm"
+        }
+      ],
+      "layout": {
+        "height": "space.8",
+        "paddingX": "space.3"
+      }
+    },
+    {
+      "name": "Skeleton",
+      "properties": [],
+      "bindings": [
+        {
+          "slot": "background",
+          "variable": "color.muted"
+        },
+        {
+          "slot": "radius",
+          "variable": "radius.md"
+        }
+      ],
+      "layout": {}
+    },
+    {
+      "name": "Table",
+      "properties": [],
+      "bindings": [
+        {
+          "slot": "border",
+          "variable": "color.border"
+        },
+        {
+          "slot": "foreground",
+          "variable": "color.foreground"
+        }
+      ],
+      "layout": {}
+    },
+    {
+      "name": "TableBody",
+      "properties": [],
+      "bindings": [],
+      "layout": {}
+    },
+    {
+      "name": "TableCell",
+      "properties": [
+        {
+          "name": "align",
+          "type": "VARIANT",
+          "options": [
+            "left",
+            "right"
+          ]
+        }
+      ],
+      "bindings": [],
+      "layout": {}
+    },
+    {
+      "name": "TableHead",
+      "properties": [],
+      "bindings": [],
+      "layout": {}
+    },
+    {
+      "name": "TableHeaderCell",
+      "properties": [
+        {
+          "name": "align",
+          "type": "VARIANT",
+          "options": [
+            "left",
+            "right"
+          ]
+        }
+      ],
+      "bindings": [],
+      "layout": {}
+    },
+    {
+      "name": "TableRow",
+      "properties": [],
+      "bindings": [],
+      "layout": {}
+    },
+    {
+      "name": "Tabs",
+      "properties": [],
+      "bindings": [
+        {
+          "slot": "foreground",
+          "variable": "color.mutedForeground"
+        },
+        {
+          "slot": "radius",
+          "variable": "radius.md"
+        }
+      ],
+      "layout": {
+        "gap": "space.2"
+      }
+    },
+    {
+      "name": "Tooltip",
+      "properties": [],
+      "bindings": [
+        {
+          "slot": "background",
+          "variable": "color.foreground"
+        },
+        {
+          "slot": "foreground",
+          "variable": "color.background"
+        },
+        {
+          "slot": "radius",
+          "variable": "radius.sm"
+        },
+        {
+          "slot": "fontSize",
+          "variable": "font.size.xs"
+        }
+      ],
+      "layout": {
+        "paddingX": "space.2",
+        "paddingY": "space.1"
+      }
+    }
+  ]
+}

@@ -1,8 +1,12 @@
 // build-catalogs.mjs — generates dist-catalogs/catalogs.json from the
-// component sources. The API half (component name + variant enums) is DERIVED
-// from the code; the design-intent half (tokenBindings + layout) is authored
-// separately (captured from Figma via Loop 1) and merged in later.
-// See docs/figma-integration.md and adr-010-catalogs-contract.md.
+// component sources. The contract has two halves:
+//   • API half (name + variant enums + defaults) — DERIVED from the code
+//     (cva definitions, Props-interface literal unions, and vanilla-extract
+//     recipe defaults). Regenerated on every build → cannot drift.
+//   • Design-intent half (tokenBindings + layout) — AUTHORED in
+//     contract/design-intent.json (captured from Figma via Loop 1) and merged
+//     in here. Review-gated by scripts/contract/gate.mjs.
+// See docs/figma-integration.md, adr-010-catalogs-contract.md, adr-011-contract-gate.md.
 
 import fs from "node:fs";
 import path from "node:path";
@@ -12,6 +16,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(__dirname, ".."); // packages/strata-ui
 const componentsDir = path.join(root, "src", "components");
 const outDir = path.join(root, "dist-catalogs");
+const designIntentPath = path.join(root, "contract", "design-intent.json");
 
 /** Return the balanced {…} block starting at `from` (src[from] must be "{"). */
 function balanced(src, from) {
@@ -59,7 +64,31 @@ function parseFlat(block) {
   return out;
 }
 
-function extract(filePath) {
+/** Extract `interface XProps { … }` as a balanced block, or null. */
+function interfaceBlock(src, name) {
+  const idx = src.search(new RegExp(`interface\\s+${name}Props\\b`));
+  if (idx === -1) return null;
+  let i = idx;
+  while (i < src.length && src[i] !== "{") i++;
+  return src[i] === "{" ? balanced(src, i) : null;
+}
+
+/** `variant?: "a" | "b"` literal-union props → { variant: ["a", "b"] }. */
+function parsePropsUnions(src) {
+  const out = {};
+  const re =
+    /(\w+)\s*\?\s*:\s*((?:"(?:\\.|[^"\\])*"|'(?:\\.|[^'\\])*')(?:\s*\|\s*(?:"(?:\\.|[^"\\])*"|'(?:\\.|[^'\\])*'))*)\s*;/g;
+  let m;
+  while ((m = re.exec(src)) !== null) {
+    const values = [...m[2].matchAll(/"((?:\\.|[^"\\])*)"|'((?:\\.|[^'\\])*)'/g)].map(
+      (mm) => (mm[1] !== undefined ? mm[1] : mm[2]),
+    );
+    if (values.length) out[m[1]] = values;
+  }
+  return out;
+}
+
+function extract(filePath, designIntent) {
   const src = fs.readFileSync(filePath, "utf8");
 
   // All exported components in this file (forwardRef, function, or compound namespace).
@@ -72,29 +101,49 @@ function extract(filePath) {
   // The file's (single) cva definition, if any.
   const cvaMatch = src.match(/const (\w+)\s*=\s*cva\(/);
   const cvaVar = cvaMatch ? cvaMatch[1] : null;
-  const variants = cvaVar ? parseVariants(blockAfter(src, "variants")) : {};
-  const defaults = cvaVar ? parseFlat(blockAfter(src, "defaultVariants")) : {};
+  const cvaVariants = cvaVar ? parseVariants(blockAfter(src, "variants")) : {};
+  const cvaDefaults = cvaVar ? parseFlat(blockAfter(src, "defaultVariants")) : {};
 
   // Which component's Props consumes this cva? Fall back to the first export.
-  const owner = cvaVar
+  const cvaOwner = cvaVar
     ? names.find((n) =>
         new RegExp(`interface ${n}Props[\\s\\S]*?VariantProps<typeof ${cvaVar}>`).test(src),
       ) ?? names[0]
     : null;
 
-  return names.map((name) => ({
-    name,
-    variants: name === owner ? variants : {},
-    defaultVariants: name === owner ? defaults : {},
-    tokenBindings: {}, // authored (design intent) — merged from Figma, Loop 1
-    layout: {},        // authored (design intent)
-  }));
+  // vanilla-extract recipe defaults live in the sibling <Name>.css.ts.
+  const base = path.basename(filePath, ".tsx");
+  const cssTsPath = path.join(path.dirname(filePath), `${base}.css.ts`);
+  const cssDefaults = fs.existsSync(cssTsPath)
+    ? parseFlat(blockAfter(fs.readFileSync(cssTsPath, "utf8"), "defaultVariants"))
+    : {};
+
+  return names.map((name) => {
+    const propsBlock = interfaceBlock(src, name);
+    const propsVariants = propsBlock ? parsePropsUnions(propsBlock) : {};
+    const intent = designIntent[name] || {};
+    return {
+      name,
+      variants: name === cvaOwner ? { ...cvaVariants, ...propsVariants } : { ...propsVariants },
+      defaultVariants: name === cvaOwner ? cvaDefaults : cssDefaults,
+      tokenBindings: intent.tokenBindings || {},
+      layout: intent.layout || {},
+    };
+  });
 }
+
+/** Load the authored design-intent half (contract/design-intent.json). */
+function loadDesignIntent() {
+  if (!fs.existsSync(designIntentPath)) return {};
+  return JSON.parse(fs.readFileSync(designIntentPath, "utf8"));
+}
+
+const designIntent = loadDesignIntent();
 
 const components = fs
   .readdirSync(componentsDir)
   .filter((f) => f.endsWith(".tsx") && !f.endsWith(".stories.tsx"))
-  .flatMap((f) => extract(path.join(componentsDir, f)))
+  .flatMap((f) => extract(path.join(componentsDir, f), designIntent))
   .sort((a, b) => a.name.localeCompare(b.name));
 
 fs.mkdirSync(outDir, { recursive: true });

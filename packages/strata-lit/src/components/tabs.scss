@@ -1,0 +1,37 @@
+:host {
+  display: block;
+}
+
+.strata-tabs-list {
+  display: inline-flex;
+  gap: var(--strata-space-1);
+  border-bottom: 1px solid var(--strata-color-border);
+}
+
+.strata-tabs-tab {
+  padding: var(--strata-space-2) var(--strata-space-4);
+  font-family: var(--strata-font-sans);
+  font-size: var(--strata-font-size-sm);
+  color: var(--strata-color-muted-foreground);
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid transparent;
+  cursor: pointer;
+}
+
+.strata-tabs-tab--active {
+  color: var(--strata-color-foreground);
+  font-weight: var(--strata-font-weight-semibold);
+  border-bottom-color: var(--strata-color-accent);
+}
+
+.strata-tabs-tab:focus-visible {
+  outline: 2px solid var(--strata-color-accent);
+  outline-offset: 2px;
+}
+
+.strata-tabs-panel {
+  padding: var(--strata-space-4) 0;
+  color: var(--strata-color-foreground);
+  font-size: var(--strata-font-size-base);
+}

@@ -1,0 +1,146 @@
+{
+  "Button": {
+    "tokenBindings": {
+      "background": "color.accent",
+      "foreground": "color.accentForeground",
+      "radius": "radius.md",
+      "fontFamily": "font.sans",
+      "fontSize": "font.size.sm",
+      "fontWeight": "font.weight.medium"
+    },
+    "layout": {
+      "height": "space.8",
+      "paddingX": "space.4",
+      "gap": "space.2"
+    }
+  },
+  "Card": {
+    "tokenBindings": {
+      "background": "color.background",
+      "border": "color.border",
+      "radius": "radius.lg",
+      "shadow": "shadow.sm"
+    },
+    "layout": {
+      "padding": "space.6",
+      "gap": "space.4"
+    }
+  },
+  "Badge": {
+    "tokenBindings": {
+      "background": "color.accent",
+      "foreground": "color.accentForeground",
+      "radius": "radius.full",
+      "fontSize": "font.size.xs",
+      "fontWeight": "font.weight.semibold"
+    },
+    "layout": {
+      "paddingX": "space.2",
+      "paddingY": "space.1"
+    }
+  },
+  "Input": {
+    "tokenBindings": {
+      "background": "color.background",
+      "border": "color.border",
+      "foreground": "color.foreground",
+      "radius": "radius.md",
+      "fontSize": "font.size.sm"
+    },
+    "layout": {
+      "height": "space.8",
+      "paddingX": "space.3"
+    }
+  },
+  "Select": {
+    "tokenBindings": {
+      "background": "color.background",
+      "border": "color.border",
+      "foreground": "color.foreground",
+      "radius": "radius.md",
+      "fontSize": "font.size.sm"
+    },
+    "layout": {
+      "height": "space.8",
+      "paddingX": "space.3"
+    }
+  },
+  "Tabs": {
+    "tokenBindings": {
+      "foreground": "color.mutedForeground",
+      "radius": "radius.md"
+    },
+    "layout": {
+      "gap": "space.2"
+    }
+  },
+  "Dialog": {
+    "tokenBindings": {
+      "background": "color.background",
+      "border": "color.border",
+      "radius": "radius.lg",
+      "shadow": "shadow.md"
+    },
+    "layout": {
+      "padding": "space.6"
+    }
+  },
+  "Tooltip": {
+    "tokenBindings": {
+      "background": "color.foreground",
+      "foreground": "color.background",
+      "radius": "radius.sm",
+      "fontSize": "font.size.xs"
+    },
+    "layout": {
+      "paddingX": "space.2",
+      "paddingY": "space.1"
+    }
+  },
+  "Table": {
+    "tokenBindings": {
+      "border": "color.border",
+      "foreground": "color.foreground"
+    },
+    "layout": {}
+  },
+  "Metric": {
+    "tokenBindings": {
+      "foreground": "color.foreground",
+      "fontSize": "font.size.3xl",
+      "fontWeight": "font.weight.bold",
+      "numeric": "font.numeric"
+    },
+    "layout": {
+      "gap": "space.1"
+    }
+  },
+  "Skeleton": {
+    "tokenBindings": {
+      "background": "color.muted",
+      "radius": "radius.md"
+    },
+    "layout": {}
+  },
+  "EmptyState": {
+    "tokenBindings": {
+      "foreground": "color.mutedForeground",
+      "background": "color.muted"
+    },
+    "layout": {
+      "padding": "space.8",
+      "gap": "space.4"
+    }
+  },
+  "SegmentedControl": {
+    "tokenBindings": {
+      "background": "color.muted",
+      "foreground": "color.foreground",
+      "radius": "radius.md"
+    },
+    "layout": {
+      "padding": "space.1",
+      "gap": "space.1"
+    }
+  }
+}
