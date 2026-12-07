@@ -13,9 +13,12 @@ Card.displayName = "Card";
 
 export function CardTitle({
   className,
+  as: Component = "h3",
   ...props
-}: React.HTMLAttributes<HTMLHeadingElement>) {
-  return <h3 className={cx("strata-card--title", className)} {...props} />;
+}: React.HTMLAttributes<HTMLHeadingElement> & {
+  as?: "h1" | "h2" | "h3" | "h4" | "h5" | "h6";
+}) {
+  return <Component className={cx("strata-card--title", className)} {...props} />;
 }
 
 export function CardDescription({

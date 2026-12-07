@@ -12,7 +12,7 @@ export function LitDemo() {
   return (
     <main className="demo-main">
       <Card>
-        <CardTitle>Buttons — custom elements</CardTitle>
+        <CardTitle as="h2">Buttons — custom elements</CardTitle>
         <CardDescription>
           @jiel/strata-lit renders the same tokens without React — usable from
           any framework, or none.
@@ -31,7 +31,7 @@ export function LitDemo() {
       </Card>
 
       <Card>
-        <CardTitle>Card &amp; tabs — slotted content</CardTitle>
+        <CardTitle as="h2">Card &amp; tabs — slotted content</CardTitle>
         <CardDescription>
           Named slots map to the React CardTitle / CardDescription API.
         </CardDescription>

@@ -82,7 +82,7 @@ function Step({ n, title, children }: { n: number; title: string; children: Reac
     <Card>
       <div style={{ display: "flex", gap: 8, alignItems: "baseline", marginBottom: 12 }}>
         <span style={{ color: "var(--strata-color-muted-foreground)", fontVariantNumeric: "tabular-nums" }}>{n}</span>
-        <CardTitle>{title}</CardTitle>
+        <CardTitle as="h2">{title}</CardTitle>
       </div>
       {children}
     </Card>

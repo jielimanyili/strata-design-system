@@ -16,7 +16,7 @@
   --strata-color-background: #ffffff;
   --strata-color-foreground: #0f172a;
   --strata-color-muted: #f1f5f9;
-  --strata-color-muted-foreground: #64748b;
+  --strata-color-muted-foreground: #475569;
   --strata-color-border: #e2e8f0;
   --strata-color-accent: #2563eb;
   --strata-color-accent-foreground: #ffffff;
@@ -71,7 +71,7 @@
   --strata-component-input-placeholder: #64748b;
   --strata-component-input-radius: 10px;
   --strata-component-badge-background: #f1f5f9;
-  --strata-component-badge-foreground: #64748b;
+  --strata-component-badge-foreground: #475569;
   --strata-component-badge-radius: 9999px;
 }
 

@@ -47,7 +47,7 @@ function ComponentShowcase() {
   return (
     <main className="demo-main">
         <Card>
-          <CardTitle>Buttons &amp; badges</CardTitle>
+          <CardTitle as="h2">Buttons &amp; badges</CardTitle>
           <CardDescription>Variants and sizes driven by design tokens.</CardDescription>
           <div className="demo-row">
             <Button>Primary</Button>
@@ -64,12 +64,12 @@ function ComponentShowcase() {
         </Card>
 
         <Card>
-          <CardTitle>Form</CardTitle>
+          <CardTitle as="h2">Form</CardTitle>
           <CardDescription>Input and Select, token-driven and accessible.</CardDescription>
           <div className="demo-stack">
             <Input placeholder="name@company.com" type="email" />
             <Select.Root defaultValue="Gala">
-              <Select.Trigger>
+              <Select.Trigger aria-label="Choose an apple">
                 <Select.Value placeholder="Choose an apple" />
                 <Select.Icon>▾</Select.Icon>
               </Select.Trigger>
@@ -93,7 +93,7 @@ function ComponentShowcase() {
         </Card>
 
         <Card>
-          <CardTitle>Tabs</CardTitle>
+          <CardTitle as="h2">Tabs</CardTitle>
           <Tabs.Root defaultValue="overview">
             <Tabs.List>
               <Tabs.Tab value="overview">Overview</Tabs.Tab>
@@ -106,7 +106,7 @@ function ComponentShowcase() {
         </Card>
 
         <Card>
-          <CardTitle>Dialog &amp; tooltip</CardTitle>
+          <CardTitle as="h2">Dialog &amp; tooltip</CardTitle>
           <CardDescription>Accessible overlays on Base UI primitives.</CardDescription>
           <div className="demo-row">
             <Tooltip.Provider>
@@ -150,7 +150,7 @@ function ComponentShowcase() {
         </Card>
 
         <Card>
-          <CardTitle>States</CardTitle>
+          <CardTitle as="h2">States</CardTitle>
           <CardDescription>Loading and empty — designed, not afterthoughts.</CardDescription>
           <div className="demo-states">
             <div style={{ display: "flex", flexDirection: "column", gap: 12 }}>
@@ -185,7 +185,7 @@ function SpendOverview() {
       <Card className="demo-table-card">
         <div className="demo-card-head">
           <div>
-            <CardTitle>Transactions</CardTitle>
+            <CardTitle as="h2">Transactions</CardTitle>
             <CardDescription>128 transactions this period</CardDescription>
           </div>
           <SegmentedControl

@@ -19,7 +19,7 @@
     "background": { "value": "#ffffff" },
     "foreground": { "value": "#0f172a" },
     "muted": { "value": "#f1f5f9" },
-    "mutedForeground": { "value": "#64748b" },
+    "mutedForeground": { "value": "#475569" },
     "border": { "value": "#e2e8f0" },
     "accent": { "value": "#2563eb" },
     "accentForeground": { "value": "#ffffff" },
@@ -103,7 +103,7 @@
     },
     "badge": {
       "background": { "value": "#f1f5f9" },
-      "foreground": { "value": "#64748b" },
+      "foreground": { "value": "#475569" },
       "radius": { "value": "9999px" }
     }
   }
