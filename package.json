@@ -4,7 +4,7 @@
   "description": "Strata — a layered design system monorepo: @jiel/strata-ui (design tokens + React components) + a demo app.",
   "packageManager": "pnpm@9.15.9",
   "scripts": {
-    "build": "pnpm --filter @jiel/strata-ui build && pnpm --filter strata-demo build",
+    "build": "pnpm --filter @jiel/strata-ui build && pnpm --filter @jiel/strata-lit build && pnpm --filter strata-demo build",
     "dev": "pnpm --filter strata-demo dev",
     "typecheck": "pnpm -r --if-present run typecheck",
     "test:figma-mcp": "node scripts/test-figma-mcp.mjs",
@@ -16,9 +16,11 @@
     "lint:tokens": "node scripts/token-lint.mjs",
     "changeset": "changeset",
     "version": "changeset version",
-    "release": "changeset publish"
+    "release": "changeset publish",
+    "lhci": "lhci autorun"
   },
   "devDependencies": {
-    "@changesets/cli": "^3.0.3"
+    "@changesets/cli": "^3.0.3",
+    "@lhci/cli": "^0.14.0"
   }
 }
