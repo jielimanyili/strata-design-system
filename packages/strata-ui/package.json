@@ -1,6 +1,6 @@
 {
   "name": "@jiel/strata-ui",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Strata — a layered React design system (design tokens + accessible components).",
   "type": "module",
   "main": "./dist/index.cjs",
